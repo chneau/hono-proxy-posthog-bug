@@ -1,4 +1,3 @@
-import type { Serve } from "bun";
 import { Hono } from "hono";
 import { cors } from "hono/cors";
 import { showRoutes } from "hono/dev";
@@ -72,5 +71,5 @@ const app = new Hono()
 
 showRoutes(app);
 
-export default { ...app, idleTimeout: 20 } satisfies Serve;
+export default { ...app, idleTimeout: 20 };
 export type ServerType = typeof app;
